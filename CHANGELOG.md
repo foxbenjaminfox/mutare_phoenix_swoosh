@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-21
+
 ### Changed
 
 - **The `html_only` / `text_only` narrowings check the email's formats at runtime.** A
@@ -20,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   the email. A `formats:` option that is absent or literally `nil` keeps both narrowings.
 - **Narrowings are reported at the template they substitute:** `:welcome` → `"welcome.html"`,
   where the diff read `render_body(e, :welcome, a)` → `render_body(e, "welcome.html", a)`.
+- Requires Mutare 0.6 (`{:mutare, "~> 0.6.0"}`) and `mutare_swoosh` 0.3 (`{:mutare_swoosh, "~> 0.3.0"}`).
 
 ### Fixed
 
@@ -120,7 +123,8 @@ Initial release.
   their reasons; and the README includes a verified recipe for pinning core's
   whole-assigns-map collapse per project.
 
-[Unreleased]: https://github.com/foxbenjaminfox/mutare_phoenix_swoosh/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/foxbenjaminfox/mutare_phoenix_swoosh/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/foxbenjaminfox/mutare_phoenix_swoosh/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/foxbenjaminfox/mutare_phoenix_swoosh/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/foxbenjaminfox/mutare_phoenix_swoosh/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/foxbenjaminfox/mutare_phoenix_swoosh/releases/tag/v0.1.0
